@@ -1,0 +1,388 @@
+{
+  "info": {
+    "name": "Hostel Allocation - Rwanda Data - Complete",
+    "description": "Complete testing collection for hostel allocation system with provinces, districts, sectors, cells, villages, students, rooms, amenities, and allocations",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. PROVINCES",
+      "item": [
+        {
+          "name": "Create Kigali City Province",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"PROVINCE_KIGALI\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Kigali City\", \"code\": \"KGL\"}"
+            },
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        },
+        {
+          "name": "Create Northern Province",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"PROVINCE_NORTH\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Northern Province\", \"code\": \"NP\"}"
+            },
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        },
+        {
+          "name": "Create Southern Province",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"PROVINCE_SOUTH\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Southern Province\", \"code\": \"SP\"}"
+            },
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        },
+        {
+          "name": "Create Eastern Province",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"PROVINCE_EAST\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Eastern Province\", \"code\": \"EP\"}"
+            },
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        },
+        {
+          "name": "Create Western Province",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"PROVINCE_WEST\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Western Province\", \"code\": \"WP\"}"
+            },
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        },
+        {
+          "name": "Get All Provinces",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {"raw": "http://localhost:5050/api/provinces", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "provinces"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. DISTRICTS",
+      "item": [
+        {
+          "name": "Gasabo (Kigali)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_GASABO\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Gasabo\", \"code\": \"GSB\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_KIGALI}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_KIGALI}}"]}
+          }
+        },
+        {
+          "name": "Kicukiro (Kigali)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_KICUKIRO\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Kicukiro\", \"code\": \"KCK\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_KIGALI}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_KIGALI}}"]}
+          }
+        },
+        {
+          "name": "Gicumbi (Northern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_GICUMBI\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Gicumbi\", \"code\": \"GCB\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_NORTH}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_NORTH}}"]}
+          }
+        },
+        {
+          "name": "Musanze (Northern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_MUSANZE\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Musanze\", \"code\": \"MSZ\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_NORTH}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_NORTH}}"]}
+          }
+        },
+        {
+          "name": "Nyaruguru (Southern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_NYARUGURU\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Nyaruguru\", \"code\": \"NYG\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_SOUTH}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_SOUTH}}"]}
+          }
+        },
+        {
+          "name": "Nyamagabe (Southern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_NYAMAGABE\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Nyamagabe\", \"code\": \"NYM\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_SOUTH}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_SOUTH}}"]}
+          }
+        },
+        {
+          "name": "Ngoma (Eastern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_NGOMA\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Ngoma\", \"code\": \"NGM\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_EAST}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_EAST}}"]}
+          }
+        },
+        {
+          "name": "Kayonza (Eastern)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_KAYONZA\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Kayonza\", \"code\": \"KYZ\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_EAST}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_EAST}}"]}
+          }
+        },
+        {
+          "name": "Nyamasheke (Western)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_NYAMASHEKE\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Nyamasheke\", \"code\": \"NYK\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_WEST}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_WEST}}"]}
+          }
+        },
+        {
+          "name": "Rusizi (Western)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": ["pm.environment.set(\"DISTRICT_RUSIZI\", pm.response.json().id);"]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Rusizi\", \"code\": \"RSZ\"}"},
+            "url": {"raw": "http://localhost:5050/api/districts/{{PROVINCE_WEST}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "districts", "{{PROVINCE_WEST}}"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. SECTORS",
+      "item": [
+        {
+          "name": "Gisozi (Gasabo)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_GISOZI\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Gisozi\", \"code\": \"GSZ\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_GASABO}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_GASABO}}"]}}
+        },
+        {
+          "name": "Kimironko (Gasabo)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_KIMIRONKO\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kimironko\", \"code\": \"KMK\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_GASABO}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_GASABO}}"]}}
+        },
+        {
+          "name": "Gatenga (Kicukiro)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_GATENGA\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Gatenga\", \"code\": \"GTG\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_KICUKIRO}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_KICUKIRO}}"]}}
+        },
+        {
+          "name": "Niboye (Kicukiro)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_NIBOYE\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Niboye\", \"code\": \"NBY\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_KICUKIRO}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_KICUKIRO}}"]}}
+        },
+        {
+          "name": "Busenyi (Gicumbi)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_BUSENYI\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Busenyi\", \"code\": \"BSY\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_GICUMBI}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_GICUMBI}}"]}}
+        },
+        {
+          "name": "Ruhengeri (Musanze)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_RUHENGERI\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Ruhengeri\", \"code\": \"RHG\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_MUSANZE}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_MUSANZE}}"]}}
+        },
+        {
+          "name": "Kigwali (Nyaruguru)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_KIGWALI\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kigwali\", \"code\": \"KGW\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_NYARUGURU}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_NYARUGURU}}"]}}
+        },
+        {
+          "name": "Kamonyi (Ngoma)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_KAMONYI\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kamonyi\", \"code\": \"KMY\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_NGOMA}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_NGOMA}}"]}}
+        },
+        {
+          "name": "Kabare (Kayonza)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_KABARE\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kabare\", \"code\": \"KBR\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_KAYONZA}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_KAYONZA}}"]}}
+        },
+        {
+          "name": "Kamembe (Rusizi)",
+          "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"SECTOR_KAMEMBE\", pm.response.json().id);"]}}],
+          "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kamembe\", \"code\": \"KMB\"}"}, "url": {"raw": "http://localhost:5050/api/sectors/{{DISTRICT_RUSIZI}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "sectors", "{{DISTRICT_RUSIZI}}"]}}
+        }
+      ]
+    },
+    {
+      "name": "4. CELLS",
+      "item": [
+        {"name": "Kigali Downtown (Gisozi)", "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"CELL_KIGALI_DT\", pm.response.json().id);"]}}], "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kigali Downtown\", \"code\": \"KDT\"}"}, "url": {"raw": "http://localhost:5050/api/cells/{{SECTOR_GISOZI}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "cells", "{{SECTOR_GISOZI}}"]}}}
+      ]
+    },
+    {
+      "name": "5. VILLAGES",
+      "item": [
+        {"name": "Kigali Downtown Village (Kigali Downtown)", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Kigali Downtown Village\", \"code\": \"KDTV\"}"}, "url": {"raw": "http://localhost:5050/api/villages/{{CELL_KIGALI_DT}}", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "villages", "{{CELL_KIGALI_DT}}"]}}}
+      ]
+    },
+    {
+      "name": "6. STUDENTS",
+      "item": [
+        {"name": "Student 1 - Kigali Downtown", "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"STUDENT_001\", pm.response.json().id);"]}}], "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Jean Paul Uwimana\", \"regNumber\": \"STU001\", \"email\": \"jean.uwimana@university.rw\", \"phone\": \"0787654321\", \"gender\": \"MALE\"}"}, "url": {"raw": "http://localhost:5050/api/students", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "students"]}}}
+      ]
+    },
+    {
+      "name": "7. ROOMS",
+      "item": [
+        {"name": "Room 101 - Kigali Downtown", "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"ROOM_001\", pm.response.json().id);"]}}], "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"Room 101\", \"roomNumber\": \"101\", \"capacity\": 4}"}, "url": {"raw": "http://localhost:5050/api/rooms", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "rooms"]}}}
+      ]
+    },
+    {
+      "name": "8. AMENITIES",
+      "item": [
+        {"name": "Amenity - WiFi", "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"AMENITY_001\", pm.response.json().id);"]}}], "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"name\": \"WiFi Internet\", \"description\": \"High-speed WiFi connectivity throughout the hostel\"}"}, "url": {"raw": "http://localhost:5050/api/amenities", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "amenities"]}}}
+      ]
+    },
+    {
+      "name": "9. ALLOCATIONS",
+      "item": [
+        {"name": "Allocation 1 - Jean Paul", "event": [{"listen": "test", "script": {"exec": ["pm.environment.set(\"ALLOCATION_001\", pm.response.json().id);"]}}], "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"student_id\": \"{{STUDENT_001}}\", \"room_id\": \"{{ROOM_001}}\", \"status\": \"ALLOCATED\"}"}, "url": {"raw": "http://localhost:5050/api/allocations", "protocol": "http", "host": ["localhost"], "port": "5050", "path": ["api", "allocations"]}}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< auca.ac.rw:hostelAllocation >---------------------
+[INFO] Building hostelAllocation 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.3:run (default-cli) > test-compile @ hostelAllocation >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hostelAllocation ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ hostelAllocation ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ hostelAllocation ---
+[INFO] skip non existing resourceDirectory E:\Down\hostelAllocation\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ hostelAllocation ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.3:run (default-cli) < test-compile @ hostelAllocation <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.3:run (default-cli) @ hostelAllocation ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-03-12T14:10:38.930+02:00  INFO 9788 --- [hostelAllocation] [           main] a.a.r.h.HostelAllocationApplication      : Starting HostelAllocationApplication using Java 21.0.6 with PID 9788 (E:\Down\hostelAllocation\target\classes started by Le Prince in E:\Down\hostelAllocation)
+2026-03-12T14:10:38.935+02:00  INFO 9788 --- [hostelAllocation] [           main] a.a.r.h.HostelAllocationApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-03-12T14:10:40.209+02:00  INFO 9788 --- [hostelAllocation] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-12T14:10:40.339+02:00  INFO 9788 --- [hostelAllocation] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 114 ms. Found 9 JPA repository interfaces.
+2026-03-12T14:10:41.402+02:00  INFO 9788 --- [hostelAllocation] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 5050 (http)
+2026-03-12T14:10:41.435+02:00  INFO 9788 --- [hostelAllocation] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-12T14:10:41.435+02:00  INFO 9788 --- [hostelAllocation] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-12T14:10:41.579+02:00  INFO 9788 --- [hostelAllocation] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2561 ms
+2026-03-12T14:10:41.983+02:00  INFO 9788 --- [hostelAllocation] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-12T14:10:42.093+02:00  INFO 9788 --- [hostelAllocation] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-12T14:10:43.243+02:00  INFO 9788 --- [hostelAllocation] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-12T14:10:43.302+02:00  INFO 9788 --- [hostelAllocation] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-12T14:10:43.738+02:00  INFO 9788 --- [hostelAllocation] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@605eb072
+2026-03-12T14:10:43.744+02:00  INFO 9788 --- [hostelAllocation] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-12T14:10:43.920+02:00  WARN 9788 --- [hostelAllocation] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-12T14:10:43.993+02:00  INFO 9788 --- [hostelAllocation] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/hostel_db]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.2
+	Default catalog/schema: hostel_db/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-12T14:10:46.174+02:00  INFO 9788 --- [hostelAllocation] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-12T14:10:46.330+02:00  INFO 9788 --- [hostelAllocation] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-12T14:10:46.479+02:00  INFO 9788 --- [hostelAllocation] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-12T14:10:47.042+02:00  WARN 9788 --- [hostelAllocation] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-12T14:10:47.690+02:00  INFO 9788 --- [hostelAllocation] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 5050 (http) with context path '/'
+2026-03-12T14:10:47.706+02:00  INFO 9788 --- [hostelAllocation] [           main] a.a.r.h.HostelAllocationApplication      : Started HostelAllocationApplication in 9.828 seconds (process running for 10.704)
+2026-03-12T14:16:23.782+02:00  INFO 9788 --- [hostelAllocation] [nio-5050-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-12T14:16:23.782+02:00  INFO 9788 --- [hostelAllocation] [nio-5050-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-12T14:16:23.787+02:00  INFO 9788 --- [hostelAllocation] [nio-5050-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: insert into provinces (province_code,province_name,province_id) values (?,?,?)
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+2026-03-12T14:19:27.758+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-3] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: District not found] with root cause
+
+java.lang.RuntimeException: District not found
+	at auca.ac.rw.hostelAllocation.service.DistrictService.lambda$getById$0(DistrictService.java:35) ~[classes/:na]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[na:na]
+	at auca.ac.rw.hostelAllocation.service.DistrictService.getById(DistrictService.java:35) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.DistrictController.getById(DistrictController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+2026-03-12T14:19:34.676+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: District not found] with root cause
+
+java.lang.RuntimeException: District not found
+	at auca.ac.rw.hostelAllocation.service.DistrictService.lambda$getById$0(DistrictService.java:35) ~[classes/:na]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[na:na]
+	at auca.ac.rw.hostelAllocation.service.DistrictService.getById(DistrictService.java:35) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.DistrictController.getById(DistrictController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+2026-03-12T14:19:47.827+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Province not found] with root cause
+
+java.lang.RuntimeException: Province not found
+	at auca.ac.rw.hostelAllocation.service.ProvinceService.lambda$getById$0(ProvinceService.java:31) ~[classes/:na]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[na:na]
+	at auca.ac.rw.hostelAllocation.service.ProvinceService.getById(ProvinceService.java:31) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.service.DistrictService.save(DistrictService.java:24) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.DistrictController.create(DistrictController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: insert into provinces (province_code,province_name,province_id) values (?,?,?)
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: insert into provinces (province_code,province_name,province_id) values (?,?,?)
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: insert into provinces (province_code,province_name,province_id) values (?,?,?)
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+2026-03-12T14:32:43.825+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Province with this code already exists] with root cause
+
+java.lang.RuntimeException: Province with this code already exists
+	at auca.ac.rw.hostelAllocation.service.ProvinceService.save(ProvinceService.java:20) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.ProvinceController.create(ProvinceController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select p1_0.province_id from provinces p1_0 where p1_0.province_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: insert into provinces (province_code,province_name,province_id) values (?,?,?)
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id from districts d1_0 where d1_0.district_code=? fetch first ? rows only
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: insert into districts (district_code,district_name,province_id,district_id) values (?,?,?,?)
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,d1_0.province_id from districts d1_0
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0 where p1_0.province_id=?
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id from sectors s1_0 where s1_0.sector_code=? fetch first ? rows only
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: insert into sectors (sector_code,district_id,sector_name,sector_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id,s1_0.sector_code,s1_0.district_id,s1_0.sector_name from sectors s1_0
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:15:38.519+02:00 ERROR 9788 --- [hostelAllocation] [io-5050-exec-10] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select s1_0.sector_id,s1_0.sector_code,s1_0.district_id,s1_0.sector_name from sectors s1_0
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name from districts d1_0 left join provinces p1_0 on p1_0.province_id=d1_0.province_id where d1_0.district_id=?
+Hibernate: select p1_0.province_id,p1_0.province_code,p1_0.province_name from provinces p1_0
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:38:59.518+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-6] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:40:41.006+02:00 ERROR 9788 --- [hostelAllocation] [io-5050-exec-10] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:41:56.880+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-9] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:43:57.460+02:00 ERROR 9788 --- [hostelAllocation] [nio-5050-exec-3] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: insert into cells (cell_code,cell_name,sector_id,cell_id) values (?,?,?,?)
+Hibernate: select c1_0.cell_id from cells c1_0 where c1_0.cell_code=? fetch first ? rows only
+2026-03-12T15:47:17.851+02:00 ERROR 9788 --- [hostelAllocation] [io-5050-exec-10] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Cell with this code already exists] with root cause
+
+java.lang.RuntimeException: Cell with this code already exists
+	at auca.ac.rw.hostelAllocation.service.CellService.save(CellService.java:22) ~[classes/:na]
+	at auca.ac.rw.hostelAllocation.controller.CellController.create(CellController.java:19) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.5.jar:7.0.5]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.18.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.5.jar:7.0.5]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.18.jar:11.0.18]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,c1_0.sector_id from cells c1_0
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from sectors s1_0 left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where s1_0.sector_id=?
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
+Hibernate: select v1_0.village_id from villages v1_0 where v1_0.village_code=? fetch first ? rows only
+Hibernate: select c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name from cells c1_0 left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where c1_0.cell_id=?
+Hibernate: select v1_0.village_id,c1_0.cell_id,c1_0.cell_code,c1_0.cell_name,s1_0.sector_id,s1_0.sector_code,d1_0.district_id,d1_0.district_code,d1_0.district_name,p1_0.province_id,p1_0.province_code,p1_0.province_name,s1_0.sector_name,v1_0.village_code,v1_0.village_name from villages v1_0 left join cells c1_0 on c1_0.cell_id=v1_0.cell_id left join sectors s1_0 on s1_0.sector_id=c1_0.sector_id left join districts d1_0 on d1_0.district_id=s1_0.district_id left join provinces p1_0 on p1_0.province_id=d1_0.province_id where v1_0.village_id=?
+Hibernate: insert into villages (cell_id,village_code,village_name,village_id) values (?,?,?,?)
